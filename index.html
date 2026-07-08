@@ -150,6 +150,169 @@ display:grid;
 grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
 gap:25px;
 }
+.contact-card{
+
+display:grid;
+
+grid-template-columns:1fr 350px;
+
+gap:40px;
+
+background:linear-gradient(160deg,#0f172a,#111827);
+
+padding:50px;
+
+border-radius:20px;
+
+border:1px solid rgba(56,189,248,.15);
+
+}
+
+.contact-left h3{
+
+font-size:2rem;
+
+color:#38bdf8;
+
+margin-bottom:20px;
+
+}
+
+.contact-left p{
+
+color:#cbd5e1;
+
+margin-bottom:30px;
+
+}
+
+.contact-info{
+
+display:flex;
+
+flex-direction:column;
+
+gap:18px;
+
+}
+
+.info-item{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+font-size:1.05rem;
+
+}
+
+.info-item span{
+
+font-size:1.4rem;
+
+}
+
+.info-item a{
+
+color:#e2e8f0;
+
+text-decoration:none;
+
+}
+
+.info-item a:hover{
+
+color:#38bdf8;
+
+}
+
+.contact-right{
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+justify-content:center;
+
+}
+
+.contact-btn{
+
+text-decoration:none;
+
+padding:15px;
+
+text-align:center;
+
+background:#111827;
+
+border:1px solid rgba(56,189,248,.2);
+
+border-radius:12px;
+
+font-weight:600;
+
+color:#38bdf8;
+
+transition:.3s;
+
+}
+
+.contact-btn:hover{
+
+background:#38bdf8;
+
+color:#020617;
+
+transform:translateY(-3px);
+
+}
+
+.availability{
+
+margin-top:15px;
+
+padding:20px;
+
+background:#020617;
+
+border-radius:12px;
+
+border-left:4px solid #38bdf8;
+
+}
+
+.availability h4{
+
+color:#38bdf8;
+
+margin-bottom:10px;
+
+}
+
+.availability p{
+
+color:#cbd5e1;
+
+line-height:1.7;
+
+}
+
+@media(max-width:768px){
+
+.contact-card{
+
+grid-template-columns:1fr;
+
+padding:30px;
+
+}
+
+}
 
 /* CARDS */
 
@@ -208,7 +371,62 @@ margin-bottom:8px;
 .contact{
 text-align:center;
 }
+.role{
+margin-bottom:40px;
+}
 
+.role h4{
+font-size:1.35rem;
+color:#38bdf8;
+margin-bottom:5px;
+}
+
+.duration{
+display:inline-block;
+margin-bottom:18px;
+color:#94a3b8;
+font-size:.95rem;
+font-weight:500;
+}
+.role{
+
+padding:25px;
+
+border-left:4px solid #38bdf8;
+
+background:#0f172a;
+
+border-radius:12px;
+
+margin-bottom:25px;
+
+transition:.3s;
+
+}
+
+.role:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 10px 25px rgba(56,189,248,.12);
+
+}
+.role ul{
+padding-left:20px;
+}
+
+.role li{
+margin-bottom:12px;
+line-height:1.8;
+color:#cbd5e1;
+}
+
+.role-divider{
+border:none;
+height:1px;
+background:rgba(56,189,248,.15);
+margin:40px 0;
+}
 .contact p{
 margin-bottom:15px;
 font-size:1.05rem;
@@ -281,13 +499,10 @@ font-size:1.2rem;
 
 <h1>Ankush Patil</h1>
 
-<h3>AI/ML Engineer | Generative AI Engineer | Data Engineer</h3>
+<h3>Software Engineer | AI/ML | Machine Learning | Generative AI | Python | Azure AI</h3>
 
 <p>
-AI/ML Engineer with 3+ years of experience building Machine Learning,
-Generative AI, RAG, Agentic AI, and Data Engineering solutions using
-Python, Azure OpenAI, LangChain, LangGraph, Databricks, FastAPI, SQL,
-and Cloud Technologies.
+AI/ML Engineer with 3+ years of experience designing and developing intelligent enterprise applications by leveraging Machine Learning, backend engineering, and data-driven solutions. Experienced in building scalable APIs, data pipelines, and cloud-native applications using Python, FastAPI, SQL, and Azure. Currently focused on developing enterprise Generative AI solutions using Azure OpenAI, Large Language Models (LLMs), LangChain, LangGraph, Retrieval-Augmented Generation (RAG), and modern AI technologies to enhance business productivity and decision-making.
 </p>
 
 <div class="hero-buttons">
@@ -315,19 +530,9 @@ Download Resume
 <div class="card">
 
 <p>
+I'm an AI/ML Engineer with 3+ years of experience building AI/ML applications, backend systems, and data-driven solutions. Currently working at Tata Consultancy Services (TCS), I develop enterprise AI applications using Python, Azure OpenAI, FastAPI, LangChain, LangGraph, Retrieval-Augmented Generation (RAG), Vector Databases, and Azure Cloud.
 
-I am an AI/ML Engineer with experience in Machine Learning, Data Engineering,
-and Generative AI applications.
-
-Currently working at Tata Consultancy Services (TCS), where I develop
-enterprise AI solutions using Azure OpenAI, LangChain, LangGraph,
-FastAPI, Vector Databases, Retrieval-Augmented Generation (RAG),
-and Azure Cloud technologies.
-
-My expertise includes building intelligent document search systems,
-AI-powered automation workflows, scalable ETL pipelines,
-and machine learning applications for analytics and forecasting.
-
+My work includes building intelligent document search systems, AI-powered automation, REST APIs, ETL pipelines, and machine learning solutions for business applications. I enjoy using Large Language Models (LLMs) and modern AI technologies to create scalable, reliable, and practical solutions that help businesses improve efficiency and make better decisions.
 </p>
 
 </div>
@@ -343,20 +548,20 @@ and machine learning applications for analytics and forecasting.
 <div class="grid">
 
 <div class="card">
-<h3>Generative AI</h3>
+<h3>Generative AI & LLMs</h3>
 <p>
-OpenAI, Azure OpenAI, Claude, Llama,
-Prompt Engineering, RAG,
-Vector Databases, Semantic Search
+Azure OpenAI, OpenAI API,Claude, Llama, LLMs, Prompt Engineering,
+Retrieval-Augmented Generation (RAG), Embeddings,
+Vector Search, Semantic Search
 </p>
 </div>
 
 <div class="card">
-<h3>Agentic AI</h3>
+<h3>Agentic AI Frameworks</h3>
 <p>
 LangChain, LangGraph,
-CrewAI, AutoGen,
-Semantic Kernel, MCP
+CrewAI, AutoGen, Model Context Protocol (MCP)
+Semantic Kernel
 </p>
 </div>
 
@@ -365,7 +570,7 @@ Semantic Kernel, MCP
 <p>
 Scikit-Learn, NLP,
 Transformers, Deep Learning,
-Forecasting Models
+Forecasting Models, Feature Engineering, Model Evaluation
 </p>
 </div>
 
@@ -373,7 +578,6 @@ Forecasting Models
 <h3>Data Engineering</h3>
 <p>
 Azure Databricks,
-ETL Pipelines,
 Data Transformation,
 Data Warehousing
 </p>
@@ -382,7 +586,7 @@ Data Warehousing
 <div class="card">
 <h3>Backend Development</h3>
 <p>
-Python, FastAPI,
+Python, FastAPI, Flask
 Django, REST APIs,
 Microservices
 </p>
@@ -415,19 +619,57 @@ CI/CD
 
 <h4>Tata Consultancy Services (TCS)</h4>
 
-<p><strong>System Engineer</strong> | May 2021 – Present</p>
+<h4>Tata Consultancy Services (TCS)</h4>
 
-<p>
+<p><strong>Full-Time | May 2021 – Present</strong></p>
 
-Developing Generative AI, AI/ML, and Data Engineering solutions using
-Azure OpenAI, LangChain, LangGraph, FastAPI, Databricks, Python,
-SQL, and Azure Cloud.
+<hr>
 
-Designed ETL pipelines, built enterprise RAG applications,
-developed AI-powered workflows, and implemented machine learning
-solutions for analytics and forecasting.
+<h5>System Engineer (Apr 2023 – Present)</h5>
 
-</p>
+<ul>
+<li>Develop enterprise Generative AI applications using Python, FastAPI, Azure OpenAI, LangChain, and REST APIs to automate business workflows.</li>
+
+<li>Build Retrieval-Augmented Generation (RAG) solutions using Azure AI Search and Azure Blob Storage, enabling semantic search across <strong>1,000+</strong> enterprise documents.</li>
+
+<li>Develop scalable backend APIs and automated data ingestion pipelines, reducing manual processing effort by <strong>~50%</strong>.</li>
+
+<li>Optimize prompt engineering and retrieval strategies, reducing information lookup time by <strong>40%+</strong>.</li>
+
+<li>Containerize backend applications using Docker and collaborate with cross-functional teams to deliver enterprise AI solutions.</li>
+</ul>
+
+<hr>
+
+<h5>Assistant System Engineer (May 2022 – Apr 2023)</h5>
+
+<ul>
+<li>Developed backend applications using Python, Flask, REST APIs, and MySQL.</li>
+
+<li>Built Machine Learning models and data preprocessing pipelines, improving prediction accuracy by <strong>15–20%</strong>.</li>
+
+<li>Performed EDA on datasets containing <strong>200K+</strong> records.</li>
+
+<li>Optimized SQL queries and automated data processing, reducing query execution time by <strong>25%</strong> and manual effort by <strong>40%</strong>.</li>
+
+<li>Worked in Agile teams, contributing to application development, testing, and production releases.</li>
+</ul>
+
+<hr>
+
+<h5>Assistant System Engineer Trainee (May 2021 – May 2022)</h5>
+
+<ul>
+<li>Completed enterprise training in Python, Data Science, Machine Learning, AI fundamentals, SQL, DSA, Agile, and software engineering.</li>
+
+<li>Developed proof-of-concept applications using Python, Flask, MySQL, Machine Learning, HTML, CSS, and Bootstrap.</li>
+
+<li>Built ML data preprocessing pipelines, reducing manual data preparation effort by <strong>~25%</strong>.</li>
+
+<li>Assisted in backend development, REST API integration, debugging, testing, and database operations.</li>
+
+<li>Collaborated with cross-functional teams in Agile development.</li>
+</ul>
 
 </div>
 
@@ -497,53 +739,72 @@ to automate enterprise knowledge retrieval.
 
 <section id="contact">
 
-<h2 class="section-title">Contact</h2>
+<h2 class="section-title">Let's Connect</h2>
 
-<div class="card contact">
+<div class="contact-card">
 
-<h3 style="color:#38bdf8;margin-bottom:20px;">
-Let's Connect
-</h3>
+<div class="contact-left">
+
+<h3>Get In Touch</h3>
 
 <p>
-📧 Email:
-<a href="mailto:ankushpatil1650@gmail.com">
-ankushpatil1650@gmail.com
-</a>
+I'm always interested in discussing AI, Machine Learning, Generative AI,
+Data Engineering, and exciting opportunities. Feel free to reach out!
 </p>
 
-<p>
-📱 Phone:
+<div class="contact-info">
+
+<div class="info-item">
+<span>📧</span>
+<a href="mailto:ankushpatil015@gmail.com">
+ankushpatil015@gmail.com
+</a>
+</div>
+
+<div class="info-item">
+<span>📱</span>
 <a href="tel:+917744885948">
 +91 7744885948
 </a>
-</p>
+</div>
 
-<p>
-📍 Pune, Maharashtra, India
-</p>
+<div class="info-item">
+<span>📍</span>
+Pune, Maharashtra, India
+</div>
 
-<p>
-💻 GitHub:
-<a href="https://github.com/ankush-patil-tech" target="_blank">
-github.com/ankush-patil-tech
+</div>
+
+</div>
+
+<div class="contact-right">
+
+<a class="contact-btn" href="https://github.com/ankush-patil-tech" target="_blank">
+💻 GitHub
 </a>
-</p>
+
+<a class="contact-btn" href="https://www.linkedin.com/in/ankushpatil1650/" target="_blank">
+🔗 LinkedIn
+</a>
+
+<a class="contact-btn" href="Ankush_Patil_Resume.pdf" download>
+📄 Download Resume
+</a>
+
+<div class="availability">
+<h4>Open to Opportunities</h4>
 
 <p>
-🔗 LinkedIn:
-<a href="https://www.linkedin.com/in/ankushpatil1650/" target="_blank">
-https://www.linkedin.com/in/ankushpatil1650/
-</a>
-</p>
-
-<p style="margin-top:25px;color:#94a3b8;">
-Open to AI/ML Engineer, Generative AI Engineer,
-Machine Learning Engineer, and Data Engineer opportunities.
+AI/ML Engineer • Generative AI • Machine Learning • Data Engineer
 </p>
 
 </div>
 
+</div>
+
+</div>
+
+</section>
 </section>
 
 <footer>
