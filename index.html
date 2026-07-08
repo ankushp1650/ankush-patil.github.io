@@ -374,7 +374,147 @@ text-align:center;
 .role{
 margin-bottom:40px;
 }
+.company-card{
 
+background:linear-gradient(160deg,#0f172a,#111827);
+
+padding:40px;
+
+border-radius:20px;
+
+border:1px solid rgba(56,189,248,.15);
+
+}
+
+.company-card h3{
+
+color:#38bdf8;
+
+font-size:2rem;
+
+margin-bottom:8px;
+
+}
+
+.company-duration{
+
+color:#94a3b8;
+
+margin-bottom:35px;
+
+}
+
+.role-card{
+
+margin-bottom:20px;
+
+border:1px solid rgba(56,189,248,.15);
+
+border-radius:15px;
+
+overflow:hidden;
+
+background:#020617;
+
+}
+
+.accordion{
+
+width:100%;
+
+background:none;
+
+border:none;
+
+color:#fff;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:22px 25px;
+
+cursor:pointer;
+
+font-size:1rem;
+
+text-align:left;
+
+transition:.3s;
+
+}
+
+.accordion:hover{
+
+background:#0f172a;
+
+}
+
+.accordion h4{
+
+color:#38bdf8;
+
+font-size:1.3rem;
+
+margin-bottom:5px;
+
+}
+
+.accordion span{
+
+color:#94a3b8;
+
+}
+
+.icon{
+
+font-size:1.2rem;
+
+transition:.3s;
+
+}
+
+.panel{
+
+max-height:0;
+
+overflow:hidden;
+
+transition:max-height .4s ease;
+
+background:#0b1120;
+
+}
+
+.panel ul{
+
+padding:20px 40px;
+
+}
+
+.panel li{
+
+margin-bottom:15px;
+
+line-height:1.8;
+
+color:#cbd5e1;
+
+}
+
+.role-card.active .panel{
+
+max-height:700px;
+
+}
+
+.role-card.active .icon{
+
+transform:rotate(180deg);
+
+}
 .role h4{
 font-size:1.35rem;
 color:#38bdf8;
@@ -612,66 +752,121 @@ CI/CD
 <section id="experience">
 
 <h2 class="section-title">Experience</h2>
+<section id="experience">
 
-<div class="timeline">
+<h2 class="section-title">Professional Experience</h2>
 
-<div class="timeline-item">
+<div class="company-card">
 
-<h4>Tata Consultancy Services (TCS)</h4>
+    <h3>Tata Consultancy Services (TCS)</h3>
+    <p class="company-duration">Full-Time • May 2021 – Present</p>
 
-<p><strong>Full-Time | May 2021 – Present</strong></p>
+    <!-- System Engineer -->
 
-<hr>
+    <div class="role-card">
 
-<h5>System Engineer (Apr 2023 – Present)</h5>
+        <button class="accordion">
+            <div>
+                <h4>🚀 System Engineer</h4>
+                <span>Apr 2023 – Present</span>
+            </div>
 
-<ul>
-<li>Develop enterprise Generative AI applications using Python, FastAPI, Azure OpenAI, LangChain, and REST APIs to automate business workflows.</li>
+            <span class="icon">▼</span>
+        </button>
 
-<li>Build Retrieval-Augmented Generation (RAG) solutions using Azure AI Search and Azure Blob Storage, enabling semantic search across <strong>1,000+</strong> enterprise documents.</li>
+        <div class="panel">
 
-<li>Develop scalable backend APIs and automated data ingestion pipelines, reducing manual processing effort by <strong>~50%</strong>.</li>
+            <ul>
 
-<li>Optimize prompt engineering and retrieval strategies, reducing information lookup time by <strong>40%+</strong>.</li>
+                <li>Develop enterprise Generative AI applications using Python, FastAPI, Azure OpenAI, LangChain, and REST APIs to automate business workflows.</li>
 
-<li>Containerize backend applications using Docker and collaborate with cross-functional teams to deliver enterprise AI solutions.</li>
-</ul>
+                <li>Build Retrieval-Augmented Generation (RAG) solutions using Azure AI Search and Azure Blob Storage, enabling semantic search across <strong>1,000+</strong> enterprise documents.</li>
 
-<hr>
+                <li>Develop scalable backend APIs and automated data ingestion pipelines, reducing manual processing effort by <strong>~50%</strong>.</li>
 
-<h5>Assistant System Engineer (May 2022 – Apr 2023)</h5>
+                <li>Optimize prompt engineering and retrieval strategies, reducing information lookup time by <strong>40%+</strong>.</li>
 
-<ul>
-<li>Developed backend applications using Python, Flask, REST APIs, and MySQL.</li>
+                <li>Containerize backend applications using Docker and collaborate with cross-functional teams to deliver enterprise AI solutions.</li>
 
-<li>Built Machine Learning models and data preprocessing pipelines, improving prediction accuracy by <strong>15–20%</strong>.</li>
+            </ul>
 
-<li>Performed EDA on datasets containing <strong>200K+</strong> records.</li>
+        </div>
 
-<li>Optimized SQL queries and automated data processing, reducing query execution time by <strong>25%</strong> and manual effort by <strong>40%</strong>.</li>
+    </div>
 
-<li>Worked in Agile teams, contributing to application development, testing, and production releases.</li>
-</ul>
+    <!-- Assistant System Engineer -->
 
-<hr>
+    <div class="role-card">
 
-<h5>Assistant System Engineer Trainee (May 2021 – May 2022)</h5>
+        <button class="accordion">
 
-<ul>
-<li>Completed enterprise training in Python, Data Science, Machine Learning, AI fundamentals, SQL, DSA, Agile, and software engineering.</li>
+            <div>
+                <h4>📈 Assistant System Engineer</h4>
+                <span>May 2022 – Apr 2023</span>
+            </div>
 
-<li>Developed proof-of-concept applications using Python, Flask, MySQL, Machine Learning, HTML, CSS, and Bootstrap.</li>
+            <span class="icon">▼</span>
 
-<li>Built ML data preprocessing pipelines, reducing manual data preparation effort by <strong>~25%</strong>.</li>
+        </button>
 
-<li>Assisted in backend development, REST API integration, debugging, testing, and database operations.</li>
+        <div class="panel">
 
-<li>Collaborated with cross-functional teams in Agile development.</li>
-</ul>
+            <ul>
+
+                <li>Developed backend applications using Python, Flask, REST APIs, and MySQL.</li>
+
+                <li>Built Machine Learning models and data preprocessing pipelines, improving prediction accuracy by <strong>15–20%</strong>.</li>
+
+                <li>Performed Exploratory Data Analysis (EDA) on datasets containing <strong>200K+</strong> records.</li>
+
+                <li>Optimized SQL queries and automated data processing, reducing query execution time by <strong>25%</strong> and manual effort by <strong>40%</strong>.</li>
+
+                <li>Worked in Agile teams, contributing to application development, testing, and production releases.</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    <!-- Trainee -->
+
+    <div class="role-card">
+
+        <button class="accordion">
+
+            <div>
+                <h4>🎓 Assistant System Engineer Trainee</h4>
+                <span>May 2021 – May 2022</span>
+            </div>
+
+            <span class="icon">▼</span>
+
+        </button>
+
+        <div class="panel">
+
+            <ul>
+
+                <li>Completed enterprise training in Python, Data Science, Machine Learning, AI fundamentals, SQL, DSA, Agile methodologies, and software engineering.</li>
+
+                <li>Developed proof-of-concept applications using Python, Flask, MySQL, Machine Learning, HTML, CSS, and Bootstrap.</li>
+
+                <li>Built ML preprocessing pipelines, reducing manual data preparation effort by <strong>~25%</strong>.</li>
+
+                <li>Assisted in backend development, REST API integration, debugging, testing, and database operations.</li>
+
+                <li>Collaborated with cross-functional teams in Agile development.</li>
+
+            </ul>
+
+        </div>
+
+    </div>
 
 </div>
 
-</div>
+</section>
 
 </section>
 
@@ -810,7 +1005,23 @@ AI/ML Engineer • Generative AI • Machine Learning • Data Engineer
 © 2026 Ankush Patil | AI/ML Engineer | Generative AI Engineer | Data Engineer
 
 </footer>
+<script>
 
+const accordions = document.querySelectorAll(".accordion");
+
+accordions.forEach(btn=>{
+
+btn.addEventListener("click",()=>{
+
+const card = btn.parentElement;
+
+card.classList.toggle("active");
+
+});
+
+});
+
+</script>
 </body>
 </html>
 ```
